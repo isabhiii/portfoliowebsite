@@ -2167,7 +2167,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ building...',
       signoffCaffeinated: '~ caffeinated...',
       githubActivity30d: '30d activity',
-      githubContributionsYear: '{count} contributions in the last year',
+      githubContributionsYear: '{count} contributions this month',
       githubNoContributions: 'No contributions',
       githubContributionOne: '1 contribution',
       githubContributionMany: '{count} contributions',
@@ -2323,7 +2323,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ am Entwickeln...',
       signoffCaffeinated: '~ voller Koffein...',
       githubActivity30d: '30T Aktivität',
-      githubContributionsYear: '{count} Beiträge im letzten Jahr',
+      githubContributionsYear: '{count} Beiträge in diesem Monat',
       githubNoContributions: 'Keine Beiträge',
       githubContributionOne: '1 Beitrag',
       githubContributionMany: '{count} Beiträge',
@@ -2479,7 +2479,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ निर्माण जारी है...',
       signoffCaffeinated: '~ कॉफ़ी के साथ...',
       githubActivity30d: '30 दिन की गतिविधि',
-      githubContributionsYear: 'पिछले वर्ष में {count} योगदान',
+      githubContributionsYear: 'इस महीने {count} योगदान',
       githubNoContributions: 'कोई योगदान नहीं',
       githubContributionOne: '1 योगदान',
       githubContributionMany: '{count} योगदान',
@@ -2634,7 +2634,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ en construction...',
       signoffCaffeinated: '~ caféiné...',
       githubActivity30d: 'Activité 30j',
-      githubContributionsYear: '{count} contributions cette dernière année',
+      githubContributionsYear: '{count} contributions ce mois-ci',
       githubNoContributions: 'Aucune contribution',
       githubContributionOne: '1 contribution',
       githubContributionMany: '{count} contributions',
@@ -2789,7 +2789,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ programando...',
       signoffCaffeinated: '~ con cafeína...',
       githubActivity30d: 'Actividad 30d',
-      githubContributionsYear: '{count} contribuciones en el último año',
+      githubContributionsYear: '{count} contribuciones este mes',
       githubNoContributions: 'Sin contribuciones',
       githubContributionOne: '1 contribución',
       githubContributionMany: '{count} contribuciones',
@@ -2944,7 +2944,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ 开发中...',
       signoffCaffeinated: '~ 咖啡加持中...',
       githubActivity30d: '30天动态',
-      githubContributionsYear: '过去一年共 {count} 次贡献',
+      githubContributionsYear: '本月共 {count} 次贡献',
       githubNoContributions: '无贡献',
       githubContributionOne: '1 次贡献',
       githubContributionMany: '{count} 次贡献',
@@ -3099,7 +3099,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ 構築中...',
       signoffCaffeinated: '~ カフェイン補給済み...',
       githubActivity30d: '30日間のアクティビティ',
-      githubContributionsYear: '過去1年間で {count} 件のコントリビューション',
+      githubContributionsYear: '今月 {count} 件のコントリビューション',
       githubNoContributions: 'コントリビューションなし',
       githubContributionOne: '1 件のコントリビューション',
       githubContributionMany: '{count} 件のコントリビューション',
@@ -3254,7 +3254,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ 구축 중...',
       signoffCaffeinated: '~ 카페인 충전 완료...',
       githubActivity30d: '30일 활동',
-      githubContributionsYear: '지난 1년간 {count}개의 기여',
+      githubContributionsYear: '이번 달 {count}개의 기여',
       githubNoContributions: '기여 없음',
       githubContributionOne: '1개의 기여',
       githubContributionMany: '{count}개의 기여',
@@ -3409,7 +3409,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ costruendo...',
       signoffCaffeinated: '~ caffeinato...',
       githubActivity30d: 'Attività 30g',
-      githubContributionsYear: "{count} contributi nell'ultimo anno",
+      githubContributionsYear: '{count} contributi questo mese',
       githubNoContributions: 'Nessun contributo',
       githubContributionOne: '1 contributo',
       githubContributionMany: '{count} contributi',
@@ -3564,7 +3564,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ desenvolvendo...',
       signoffCaffeinated: '~ cafeinado...',
       githubActivity30d: 'Atividade 30d',
-      githubContributionsYear: '{count} contribuições no último ano',
+      githubContributionsYear: '{count} contribuições este mês',
       githubNoContributions: 'Sem contribuições',
       githubContributionOne: '1 contribuição',
       githubContributionMany: '{count} contribuições',
@@ -3719,7 +3719,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ aan het ontwikkelen...',
       signoffCaffeinated: '~ vol cafeïne...',
       githubActivity30d: '30d activiteit',
-      githubContributionsYear: '{count} bijdragen in het afgelopen jaar',
+      githubContributionsYear: '{count} bijdragen deze maand',
       githubNoContributions: 'Geen bijdragen',
       githubContributionOne: '1 bijdrage',
       githubContributionMany: '{count} bijdragen',
@@ -3874,7 +3874,7 @@ function initLanguageSwitcher() {
       signoffBuilding: '~ قيد التطوير...',
       signoffCaffeinated: '~ مع القهوة...',
       githubActivity30d: 'نشاط 30 يوماً',
-      githubContributionsYear: '{count} مساهمة في العام الماضي',
+      githubContributionsYear: '{count} مساهمة هذا الشهر',
       githubNoContributions: 'لا توجد مساهمات',
       githubContributionOne: 'مساهمة واحدة',
       githubContributionMany: '{count} مساهمات',
@@ -5631,11 +5631,15 @@ async function initGitHubBar() {
     const recent = days.slice(-DAYS);
     if (totalEl) {
       if (typeof yearTotal === 'number') {
+        const monthPrefix = new Date().toISOString().slice(0, 7);
+        const monthTotal = days
+          .filter((d) => d.date && d.date.startsWith(monthPrefix))
+          .reduce((sum, d) => sum + (d.count || 0), 0);
         const tpl =
           typeof window.__getTranslatedText === 'function'
             ? window.__getTranslatedText('githubContributionsYear')
-            : '{count} contributions in the last year';
-        totalEl.textContent = tpl.replace('{count}', String(yearTotal));
+            : '{count} contributions this month';
+        totalEl.textContent = tpl.replace('{count}', String(monthTotal));
       } else {
         totalEl.textContent =
           typeof window.__getTranslatedText === 'function'
