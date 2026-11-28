@@ -3028,7 +3028,37 @@ html.dark .vt-root {
 }
 
 .work-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.work-tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  line-height: 1.4;
   color: var(--secondary-text);
+  background: rgba(0, 0, 0, 0.03);
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+html.dark .work-tag-pill {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.work-tag-pill svg,
+.work-tag-pill img {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+  display: block;
 }
 
 .work-header-row {
