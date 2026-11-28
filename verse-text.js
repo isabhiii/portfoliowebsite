@@ -551,6 +551,11 @@
       raf = requestAnimationFrame(step);
     }
 
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => {
+      replay();
+    });
+
     el.addEventListener('mouseenter', () => {
       hovering = true;
       if (!raf && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
