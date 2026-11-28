@@ -1638,6 +1638,10 @@ html.dark .social-icon-link[data-social="github"]:focus-visible {
   text-underline-offset: 3px;
 }
 
+.ruru-footer .social-icons-group {
+  margin-left: auto;
+}
+
 /* ── DESIGNERDADA FAVORITES SECTION (Pixel-by-pixel) ── */
 .fav-intro {
   font-size: 0.875rem;
