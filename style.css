@@ -3038,8 +3038,8 @@ html.dark .vt-root {
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  padding: 2px 8px;
+  gap: 0;
+  padding: 5px;
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 500;
@@ -3049,6 +3049,39 @@ html.dark .vt-root {
   border: 1px solid var(--border-color);
   white-space: nowrap;
   cursor: default;
+  transition: padding 0.34s cubic-bezier(0.34, 1.56, 0.64, 1),
+              gap 0.34s cubic-bezier(0.34, 1.56, 0.64, 1),
+              background-color 0.2s ease,
+              border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.work-tag-label {
+  display: inline-block;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-width 0.36s cubic-bezier(0.34, 1.56, 0.64, 1),
+              opacity 0.2s ease;
+}
+
+.work-tag-pill:hover,
+.work-tag-pill:focus-visible {
+  gap: 5px;
+  padding: 4px 10px 4px 7px;
+  color: var(--primary-text);
+  background: rgba(0, 0, 0, 0.055);
+}
+
+html.dark .work-tag-pill:hover,
+html.dark .work-tag-pill:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.work-tag-pill:hover .work-tag-label,
+.work-tag-pill:focus-visible .work-tag-label {
+  max-width: 110px;
+  opacity: 1;
 }
 
 .work-tag-pill[data-note]::after {
